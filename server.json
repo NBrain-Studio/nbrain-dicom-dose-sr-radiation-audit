@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-dicom-dose-sr-radiation-audit",
+  "description": "Radiology ICRP 103 effective dose (CTDIvol/DLP/ESAK) & SFDA/FANR/GAHAR DRL auditor MCP",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-dicom-dose-sr-radiation-audit",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

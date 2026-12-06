@@ -1,0 +1,35 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "NBrain Radiology ICRP 103 Dose & SFDA/FANR/GAHAR Diagnostic Reference Level (DRL) Auditor + MCP",
+  "description": "Zero-dependency Python SDK & MCP server auditing CT & radiography patient radiation exposure (CTDIvol, DLP, Chest X-Ray ESAK, ICRP 103 age/region effective dose in mSv) against Saudi SFDA, UAE FANR, Egypt GAHAR, and IAEA Diagnostic Reference Levels (DRLs).",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-dicom-dose-sr-radiation-audit",
+  "programmingLanguage": "Python",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "datePublished": "2026-12-06",
+  "keywords": [
+    "radiology",
+    "dicom",
+    "radiation-dose",
+    "icrp-103",
+    "ctdivol",
+    "drl",
+    "clinical-ai",
+    "pacs",
+    "mcp"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain Unified Ecosystem (nbra.in)",
+        "url": "https://nbra.in/"
+      }
+    }
+  ]
+}

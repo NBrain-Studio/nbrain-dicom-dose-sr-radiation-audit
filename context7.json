@@ -1,0 +1,19 @@
+{
+  "projectTitle": "NBrain Radiology ICRP 103 Dose & SFDA/FANR/GAHAR Diagnostic Reference Level (DRL) Auditor + MCP",
+  "description": "Zero-dependency Python SDK & MCP server auditing CT & radiography patient radiation exposure (CTDIvol, DLP, Chest X-Ray ESAK, ICRP 103 age/region effective dose in mSv) against Saudi SFDA, UAE FANR, Egypt GAHAR, and IAEA Diagnostic Reference Levels (DRLs).",
+  "folders": [
+    "src",
+    "paper",
+    "docs"
+  ],
+  "excludeFolders": [
+    "dist",
+    "build",
+    "__pycache__"
+  ],
+  "rules": [
+    "Use exact Decimal / Fraction arithmetic for all monetary and cadastral computations.",
+    "Never upload private clinical or financial records to external third-party servers.",
+    "Verify every change with python -m unittest discover -s tests -v."
+  ]
+}
